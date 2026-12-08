@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/br/app/kairos-memories-worth-keepin/id6752028028?l=en-GB"><img src=".github/assets/badge-app-store-ptbr.svg" height="54" alt="Baixar na App Store"></a>
+  <a href="https://apps.apple.com/br/app/kairos-memories-worth-keepin/id6752028028?l=en-GB"><img src=".github/assets/badge-app-store-ptbr.svg" width="162" alt="Baixar na App Store"></a>
 </p>
 
 <p align="center">
