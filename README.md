@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/br/app/kairos-memories-worth-keepin/id6752028028?l=en-GB"><img src=".github/assets/botao-app-store.svg" width="260" alt="Baixar o Kairos na App Store"></a>
+  <a href="https://apps.apple.com/br/app/kairos-memories-worth-keepin/id6752028028?l=en-GB"><img src=".github/assets/badge-app-store-ptbr.svg" height="54" alt="Baixar na App Store"></a>
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@ A semana passa rápido, e o que ela teve de bom vai junto: a foto do almoço com
 
 O **Kairos**[^1] guarda essas memórias. Você junta as fotos e as músicas da semana, monta uma colagem com elas e, se quiser, fecha tudo numa **cápsula do tempo** que só abre na data que você escolher.
 
-O app está publicado na **App Store**.
+O Kairos está disponível na **App Store**.
 
 <a id="telas"></a>
 <img src=".github/assets/div-02.svg" width="100%" alt="Divisor da seção 02">
@@ -74,7 +74,7 @@ Até a data chegar, ela fica na aba **Closed** e o card mostra quanto tempo falt
 
 ## O meu papel
 
-Fui um dos seis integrantes do time. Fiquei com duas frentes inteiras: a **cápsula do tempo**, no front-end e no back-end, e a **música**, da tela de adicionar até toda a integração com o MusicKit. No resto do app, fiz ajustes pontuais no front-end.
+Fui um dos seis integrantes do time. Fiquei com a cápsula do tempo, no front-end e no back-end, e com a música, da tela à integração com o MusicKit.
 
 <p align="center">
   <img src=".github/assets/papel.svg" width="100%" alt="Dois blocos. À esquerda, a cápsula do tempo, no front-end e no back-end: nas telas, criar cápsula, cards com contagem regressiva, abertas e fechadas e memórias da cápsula; em dados e lógica, os modelos em SwiftData e a abertura pela data. À direita, a música: a tela de adicionar música e a integração com o MusicKit, do pedido de permissão do Apple Music à busca de músicas e álbuns, com capa, artista e ano. Embaixo, uma faixa: e ajustes pontuais no front-end de outras telas do app.">
@@ -82,10 +82,10 @@ Fui um dos seis integrantes do time. Fiquei com duas frentes inteiras: a **cáps
 
 | | O que eu fiz |
 |---|---|
-| **Cápsula do tempo · front-end** | A tela de criação (cor, data, hora e mensagem), os cards com contagem regressiva, as abas Closed e Open e as telas da cápsula fechada e aberta, com as memórias guardadas nela. |
-| **Cápsula do tempo · back-end** | Os modelos `Capsule` e `MemoryCapsule` em SwiftData e o `TimeCapsuleViewModel`, que cria a cápsula com as memórias da semana e a abre quando a data chega. |
-| **Música** | A tela de adicionar música e toda a orquestração com o MusicKit: o pedido de permissão do Apple Music, a busca de músicas e álbuns no catálogo enquanto o usuário digita e a conversão de cada resultado em memória, com título, artista, ano e capa. |
-| **Outras telas** | Ajustes pontuais no front-end do resto do app. |
+| **Cápsula · front-end** | Criação, cards com contagem regressiva, abas Closed e Open e as telas da cápsula. |
+| **Cápsula · back-end** | Modelos em SwiftData e a lógica que cria e abre a cápsula pela data. |
+| **Música** | Tela de adicionar música e a integração com o MusicKit: permissão, busca e conversão em memória. |
+| **Outras telas** | Ajustes pontuais no front-end. |
 
 <a id="arquitetura"></a>
 <img src=".github/assets/div-04.svg" width="100%" alt="Divisor da seção 04">
@@ -109,17 +109,15 @@ Quatro decisões técnicas:
 
 ## Em números
 
-| 6 semanas | 6 pessoas | 20 pull requests | 99 stickers |
-|:---:|:---:|:---:|:---:|
-| <sub>de agosto a outubro de 2025</sub> | <sub>desenvolvimento e design</sub> | <sub>integrados na branch de desenvolvimento</sub> | <sub>para usar na colagem</sub> |
+| 6 semanas | 6 pessoas | 99 stickers |
+|:---:|:---:|:---:|
+| <sub>de agosto a outubro de 2025</sub> | <sub>desenvolvimento e design</sub> | <sub>para usar na colagem</sub> |
 
-Quinto challenge da **Apple Developer Academy**, publicado na App Store.
+Quinto challenge da **Apple Developer Academy**, disponível na App Store.
 
 ### Equipe
 
-<!-- TODO: se quiser, mandar os LinkedIns da equipe para virar link em cada nome, como no Node. -->
-
-**Anna Martuti** · **Letícia Marini** · **Lucas Peixoto** · **Ludvik de Paula** · **Vidal Bernal**
+[**Anna Martuti**](https://www.linkedin.com/in/amartuti/) · **Letícia Marini** · [**Lucas Peixoto**](https://www.linkedin.com/in/lucas-peixoto-goncalves/) · [**Ludivik de Paula**](https://www.linkedin.com/in/ludivik-de-paula/) · [**Vidal Bernal**](https://www.linkedin.com/in/vidal-daniel-cabrera-bernal-900774259/)
 
 <details>
 <summary><b>Stack completa</b></summary>
@@ -148,5 +146,7 @@ Quer conversar sobre o Kairos, sobre SwiftUI ou sobre um projeto seu? Me encontr
   <a href="https://github.com/marlonribasoficial"><b>GitHub</b></a> ·
   <a href="https://www.linkedin.com/in/marlon-ribas/"><b>LinkedIn</b></a>
 </p>
+
+<sub>Apple e o logo da Apple são marcas comerciais da Apple Inc., registradas nos EUA e em outros países. App Store é uma marca de serviço da Apple Inc.</sub>
 
 [^1]: Em grego, *kairós* é o momento certo, o instante que importa. É diferente de *chrónos*, o tempo que passa no relógio.
