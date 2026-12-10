@@ -140,6 +140,8 @@ Quinto challenge da **Apple Developer Academy**, disponível na App Store.
 
 ## Contato
 
+Veja a política de privacidade do Kairos [aqui](https://github.com/martuti/Kairos/blob/main/README.md).
+
 Quer conversar sobre o Kairos, sobre SwiftUI ou sobre um projeto seu? Me encontre aqui:
 
 <p>
