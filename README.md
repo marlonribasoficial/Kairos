@@ -117,7 +117,11 @@ Quinto challenge da **Apple Developer Academy**, disponível na App Store.
 
 ### Equipe
 
-[**Anna Martuti**](https://www.linkedin.com/in/amartuti/) · **Letícia Marini** · [**Lucas Peixoto**](https://www.linkedin.com/in/lucas-peixoto-goncalves/) · [**Ludivik de Paula**](https://www.linkedin.com/in/ludivik-de-paula/) · [**Vidal Bernal**](https://www.linkedin.com/in/vidal-daniel-cabrera-bernal-900774259/)
+- [**Anna Martuti**](https://www.linkedin.com/in/amartuti/)
+- **Letícia Marini**
+- [**Lucas Peixoto**](https://www.linkedin.com/in/lucas-peixoto-goncalves/)
+- [**Ludivik de Paula**](https://www.linkedin.com/in/ludivik-de-paula/)
+- [**Vidal Bernal**](https://www.linkedin.com/in/vidal-daniel-cabrera-bernal-900774259/)
 
 <details>
 <summary><b>Stack completa</b></summary>
