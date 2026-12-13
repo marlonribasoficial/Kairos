@@ -107,15 +107,7 @@ Quatro decisões técnicas:
 
 <img src=".github/assets/div-05.svg" width="100%" alt="Divisor da seção 05">
 
-## Em números
-
-| 6 semanas | 6 pessoas | 99 stickers |
-|:---:|:---:|:---:|
-| <sub>de agosto a outubro de 2025</sub> | <sub>desenvolvimento e design</sub> | <sub>para usar na colagem</sub> |
-
-Quinto challenge da **Apple Developer Academy**, disponível na App Store.
-
-### Equipe
+## Equipe
 
 - [**Anna Martuti**](https://www.linkedin.com/in/amartuti/)
 - **Letícia Marini**
